@@ -8,7 +8,7 @@ The project follows a practical analytics workflow, covering data cleaning, expl
 
 ## Project Documentation
 
-[View Retail Data Analytics – Project Report](Report/Retail_Data_Analytics_–_Project_Report.pdf)
+[View Retail Data Analytics – Project Report](<Report/Retail Data Analytics – Project Report.pdf>)
 
 ## Tools & Technologies
 
