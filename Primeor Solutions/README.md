@@ -1,10 +1,14 @@
-# Prime Solutions – Retail Data Analytics Project
+# Primeor Solutions – Retail Data Analytics Project
 
 ## Project Overview
 
 Primeor Solutions is an end-to-end retail data analytics project focused on exploring transactional data, preparing datasets for analysis, identifying business trends and presenting findings through data visualisation.
 
 The project follows a practical analytics workflow, covering data cleaning, exploratory analysis, relational database management, SQL querying and interactive dashboard development.
+
+## Project Documentation
+
+[View Project Documentation (PDF)](Report/Retail_Data_Analytics_–_Project_Report.pdf)
 
 ## Tools & Technologies
 
